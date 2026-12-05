@@ -43,6 +43,19 @@ Hourly temperature data can be retrieved from Open-Meteo when the API request su
 
 Developed using HTML, CSS and JavaScript in Visual Studio Code, without external frameworks or build tools.
 
+
+## 📸 Screenshots
+
+### Homepage
+![SkyDial Homepage](screenshots/homepage.png)
+
+### Interactive Weather Slider
+![Interactive Slider](screenshots/interactive-slider.png)
+
+### Mobile Responsive View
+![Mobile View](screenshots/mobile-view.png)
+
+
 ## 👩‍💻 Developer
 
 **Arpita Singh**
